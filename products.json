@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mustard",
+    "name": "Mustard Lace Cardigan",
+    "category": "Cardigans",
+    "image": "assets/mustard-flat.png",
+    "model": "assets/mustard-model-portrait.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "vest",
+    "name": "Colorblock Crochet Vest",
+    "category": "Vests",
+    "image": "assets/vest-flat.png",
+    "model": "assets/vest-model.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "royal",
+    "name": "Royal Blue Floral Coat",
+    "category": "Cardigans",
+    "image": "assets/royal-flat.png",
+    "model": "assets/royal-model-portrait.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower Granny Square Cardigan",
+    "category": "Cardigans",
+    "image": "assets/sunflower-flat.png",
+    "model": "assets/sunflower-model.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "monochrome",
+    "name": "Monochrome Hooded Cardigan",
+    "category": "Hooded",
+    "image": "assets/monochrome-flat.png",
+    "model": "assets/monochrome-model-portrait.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "yellow",
+    "name": "Blue & Yellow Pom-Pom Jacket",
+    "category": "Cardigans",
+    "image": "assets/yellow-flat.png",
+    "model": "assets/yellow-model.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  },
+  {
+    "id": "festive",
+    "name": "Festive Striped Cardigan",
+    "category": "Cardigans",
+    "image": "assets/festive-flat.png",
+    "model": "assets/festive-model-portrait.png",
+    "description": "Handcrafted crochet design, made with care. Contact us for available sizes, colors, pricing and production time."
+  }
+]

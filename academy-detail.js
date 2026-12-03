@@ -1,0 +1,3 @@
+document.querySelectorAll("[data-year]").forEach(node=>node.textContent=new Date().getFullYear());
+document.querySelector("#menu-toggle")?.addEventListener("click",event=>{const menu=document.querySelector("#primary-nav"),open=menu.classList.toggle("open");event.currentTarget.setAttribute("aria-expanded",String(open));});
+document.addEventListener("keydown",event=>{if(event.key!=="Escape")return;const menu=document.querySelector("#primary-nav"),toggle=document.querySelector("#menu-toggle");if(!menu?.classList.contains("open"))return;menu.classList.remove("open");toggle?.setAttribute("aria-expanded","false");toggle?.focus();});
